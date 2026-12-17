@@ -70,3 +70,4 @@ lib/
 - [Введене повідомлення](docs/screenshots/03-typed.png)
 - [Повідомлення в дорозі, оператор друкує](docs/screenshots/04-sending.png)
 - [Відповідь оператора](docs/screenshots/05-reply.png)
+- [Порожня історія: окрема заглушка](docs/screenshots/06-empty-history.png)
