@@ -64,7 +64,11 @@ class _ChatScreenState extends State<ChatScreen> {
     return data;
   }
 
-  void _reload() => setState(() => _initial = _load());
+  void _reload() {
+    setState(() {
+      _initial = _load();
+    });
+  }
 
   void _scrollToBottom() {
     if (!_scroll.hasClients) return;
